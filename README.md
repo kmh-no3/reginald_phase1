@@ -78,20 +78,6 @@ Reginald: かしこまりました。本日の予定をご案内いたします.
 - `quit`
 - `終了`
 
-## 🛡️ セキュリティ
-
-### 機密情報の管理
-- APIキーは`.env`ファイルで管理
-- 認証ファイルは`.gitignore`で除外
-- 仮想環境を使用してパッケージを分離
-
-### 除外されるファイル
-- `.env` - 環境変数
-- `token.json` - Google認証トークン
-- `credentials.json` - Google OAuth認証情報
-- `api_key.txt` - APIキー
-- `venv/` - 仮想環境
-
 ## 📋 依存パッケージ
 
 - `openai` - OpenAI APIクライアント
@@ -99,18 +85,6 @@ Reginald: かしこまりました。本日の予定をご案内いたします.
 - `google-auth` - Google認証
 - `google-auth-oauthlib` - Google OAuth
 - `google-api-python-client` - Google API
-
-## 🤝 貢献方法
-
-1. このリポジトリをフォーク
-2. 機能ブランチを作成 (`git checkout -b feature/amazing-feature`)
-3. 変更をコミット (`git commit -m 'Add amazing feature'`)
-4. ブランチにプッシュ (`git push origin feature/amazing-feature`)
-5. プルリクエストを作成
-
-## 📄 ライセンス
-
-このプロジェクトはMITライセンスの下で公開されています。詳細は[LICENSE](LICENSE)ファイルを参照してください。
 
 ## 🆘 トラブルシューティング
 
@@ -128,10 +102,6 @@ Reginald: かしこまりました。本日の予定をご案内いたします.
 #### パッケージインストールエラー
 - 仮想環境が有効化されているか確認
 - `pip`が最新版か確認
-
-## 📞 サポート
-
-問題が発生した場合や質問がある場合は、[Issues](https://github.com/kmh-no3/reginald-ai-assistant/issues)で報告してください。
 
 ## 🙏 謝辞
 
