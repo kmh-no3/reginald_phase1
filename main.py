@@ -14,7 +14,7 @@ load_dotenv()
 # 新しいOpenAI APIクライアントの初期化
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-# ユーザーの呼称（任意）: .env に USER_DISPLAY_NAME=健司 などを入れておくと丁寧に呼びかけます
+# ユーザーの呼称（任意）: .env に USER_DISPLAY_NAME=あなたの名前 などを入れておくと丁寧に呼びかけます
 USER_DISPLAY_NAME = os.getenv("USER_DISPLAY_NAME", "")  # 空なら「お客様」など中立呼称にフォールバック
 
 # Google Calendar スコープ
