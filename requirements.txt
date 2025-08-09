@@ -1,0 +1,13 @@
+# OpenAI API
+openai>=1.0.0
+
+# 環境変数管理
+python-dotenv>=1.0.0
+
+# Google API関連
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.0.0
+
+# その他の依存関係
+requests>=2.25.0
