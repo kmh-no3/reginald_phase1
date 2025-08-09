@@ -1,0 +1,39 @@
+# 環境変数ファイル（APIキーなど機密情報）
+.env
+.env.local
+.env.*.local
+
+# 認証ファイル
+token.json
+credentials.json
+OAuth_client.txt
+api_key.txt
+
+# Python仮想環境
+venv/
+.venv/
+env/
+ENV/
+
+# Pythonキャッシュ
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ログファイル
+*.log
+
+# IDE設定
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# 一時ファイル
+*.tmp
+*.temp
